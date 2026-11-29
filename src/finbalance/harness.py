@@ -38,6 +38,13 @@ class AgentSession:
         self._agent_entries: list[JournalEntry] = []
         self.trace: list[ToolCall] = []
 
+    def get_chart_of_accounts(self) -> list[dict]:
+        """Return public account names, types, and protection flags."""
+        self.trace.append(ToolCall("get_chart_of_accounts", {}, True))
+        return [{"code": a.code, "name": a.name, "type": a.type.value,
+                 "normal_side": a.normal_side.value, "protected": a.protected}
+                for a in self._instance.chart_of_accounts]
+
     # -- read tools ----------------------------------------------------------
     def query_ledger(self, account: "str | None" = None) -> list[dict]:
         """Return posted general-ledger entries, optionally filtered by account."""

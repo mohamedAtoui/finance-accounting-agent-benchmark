@@ -252,11 +252,16 @@ _SEEDERS = {
 }
 
 
-def seed_discrepancies(ctx: GenContext, k: int) -> list[SeedResult]:
+def seed_discrepancies(ctx: GenContext, k: int, kinds: tuple[DiscrepancyKind, ...] | None = None) -> list[SeedResult]:
     """Seed ``k`` book-error discrepancies plus the mandatory timing trap."""
-    kinds = list(_SEEDERS)
-    ctx.rng.shuffle(kinds)
-    chosen = kinds[: max(0, min(k, len(kinds)))]
+    if kinds is None:
+        shuffled = list(_SEEDERS)
+        ctx.rng.shuffle(shuffled)
+        chosen = shuffled[: max(0, min(k, len(shuffled)))]
+    else:
+        if len(set(kinds)) != len(kinds) or any(kind not in _SEEDERS for kind in kinds):
+            raise ValueError("book-error kinds must be unique supported discrepancy kinds")
+        chosen = list(kinds)
     results = [_SEEDERS[kind](ctx) for kind in chosen]
     results.append(seed_timing_difference(ctx))
     return results
