@@ -58,6 +58,15 @@ present, and the primitive error mechanisms are shared between splits.
 forward month by month; reported balances do not overwrite actual ledger state.
 Repeat with several seeds and report both mean score and all-month success. The
 12-month oracle regression checks the generator/verifier, not a learned agent.
+Only the explicit `OracleAgent` receives the answer key; ordinary campaign agents
+are called with `run(session)` alone.
+
+The [saved twelve-close baseline](../samples/campaign-12-month-baseline.md) uses
+seed 1, all five book errors per close, and generator seeds 1000–1011. It records
+every scorecard, the 12-close denominator, 14-account drift denominators and source
+hashes. Run `python examples/campaign_baseline.py --check` to verify the outputs.
+The deliberately accrual-blind rule-based baseline reconciles 0/12 closes. This
+single dependent trajectory does not estimate an LLM's reliability.
 
 To add an error type, add its enum and seeder, include evidence in public documents,
 and supply canonical adjustments. The generator must continue to assert that gold

@@ -15,6 +15,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+from .agents import OracleAgent
 from .generator import generate_instance
 from .harness import AgentSession
 from .ledger import replay
@@ -27,6 +28,8 @@ class MonthResult:
     month: int
     scorecard: Scorecard
     drift_accounts: int  # accounts where the agent's carried close != gold close
+    tracked_accounts: int
+    max_account_drift_cents: int
 
 
 def run_campaign(agent_factory, seed: int, months: int = 3, k: int = 4) -> list[MonthResult]:
@@ -43,7 +46,10 @@ def run_campaign(agent_factory, seed: int, months: int = 3, k: int = 4) -> list[
         inst_a, _gt_a = generate_instance(month_seed, k=k, opening_balances=agent_carry,
                                           instance_id=f"m{m + 1}")
 
-        sub = agent_factory().run(AgentSession(inst_a), gt)
+        agent = agent_factory()
+        session = AgentSession(inst_a)
+        # Only the explicit calibration oracle receives the hidden answer key.
+        sub = agent.run(session, gt) if isinstance(agent, OracleAgent) else agent.run(session)
         sc = score(inst_a, gt, sub)
 
         # Agent's actual closing position (replay its entries from ITS opening).
@@ -51,7 +57,10 @@ def run_campaign(agent_factory, seed: int, months: int = 3, k: int = 4) -> list[
         gold_close = gt.gold_final_balances
         drift = sum(1 for c in gold_close if not within_tolerance(agent_close.get(c, 0), gold_close[c], 1))
 
-        results.append(MonthResult(month=m + 1, scorecard=sc, drift_accounts=drift))
+        maximum_drift = max(abs(agent_close.get(c, 0) - gold_close[c]) for c in gold_close)
+        results.append(MonthResult(month=m + 1, scorecard=sc, drift_accounts=drift,
+                                   tracked_accounts=len(gold_close),
+                                   max_account_drift_cents=maximum_drift))
         agent_carry = agent_close   # <-- the agent lives with its own mistakes
         gold_carry = gold_close
 

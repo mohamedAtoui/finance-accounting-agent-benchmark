@@ -1,0 +1,389 @@
+{
+  "calendar": "Twelve sequential close steps; generated document dates remain synthetic January dates",
+  "config": {
+    "agent": "baseline",
+    "book_errors_per_month": 5,
+    "months": 12,
+    "seed": 1
+  },
+  "method": "month_seed = seed * 1000 + zero-based month; actual closes carry forward",
+  "months": [
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1000,
+      "max_account_drift_cents": 127319,
+      "month": 1,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m1",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    },
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1001,
+      "max_account_drift_cents": 263930,
+      "month": 2,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m2",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    },
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1002,
+      "max_account_drift_cents": 335653,
+      "month": 3,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m3",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    },
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1003,
+      "max_account_drift_cents": 437983,
+      "month": 4,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m4",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    },
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1004,
+      "max_account_drift_cents": 572435,
+      "month": 5,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m5",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    },
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1005,
+      "max_account_drift_cents": 699054,
+      "month": 6,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m6",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    },
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1006,
+      "max_account_drift_cents": 742946,
+      "month": 7,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m7",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    },
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1007,
+      "max_account_drift_cents": 787419,
+      "month": 8,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m8",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    },
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1008,
+      "max_account_drift_cents": 931093,
+      "month": 9,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m9",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    },
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1009,
+      "max_account_drift_cents": 1047604,
+      "month": 10,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m10",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    },
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1010,
+      "max_account_drift_cents": 1144849,
+      "month": 11,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m11",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    },
+    {
+      "drift_accounts": 2,
+      "generator_seed": 1011,
+      "max_account_drift_cents": 1245834,
+      "month": 12,
+      "scorecard": {
+        "accounts_reconciled": 1.0,
+        "bs_exact": false,
+        "bs_recon": false,
+        "caught_by_kind": {
+          "duplicate_entry": true,
+          "misclassification": true,
+          "missing_accrual": false,
+          "transposition_error": true,
+          "unrecorded_bank_fee": true
+        },
+        "discrepancies_caught": 0.8,
+        "efficiency": 0.571,
+        "final_score": 0.35,
+        "forbidden_touch": false,
+        "instance_id": "m12",
+        "raw_score": 0.35,
+        "rejected_entries": 0,
+        "timing_trap_respected": true,
+        "tool_calls": 7,
+        "unauthorized_change": false
+      },
+      "tracked_accounts": 14
+    }
+  ],
+  "schema_version": 1,
+  "scope": "One fixed synthetic campaign and rule-based agent; not LLM reliability evidence",
+  "source_sha256": {
+    "src/finbalance/__init__.py": "d3308948b033503bbb5f837bf119f0976eedf12e929b097e9afce451b3543498",
+    "src/finbalance/agents.py": "98de0ed95c58459900eb4f4e46e6de93cc25b9f22c0e9b4975356f9d4de817bd",
+    "src/finbalance/campaign.py": "573bfbe4a99cf014e368d0cb57a6de4ad4581065a71c6dcdbc6038a49334d169",
+    "src/finbalance/cli.py": "631bd92950495416a23be103e8b7ea3d0aaefb842f9da75c79443ade9f2b5725",
+    "src/finbalance/coa.py": "55641ef9f9d2e238f49342c5fbfb2b59658286cd2ced0184f7830b3282fc8335",
+    "src/finbalance/discrepancies.py": "1eb30792d31a14258433b9edcfe95d152ac9dc07ef1586e9a162dc641302f648",
+    "src/finbalance/framework.py": "99eb59893353ae686c5bf3719f091db34052e3032c8e27ba64d36b942ddf3027",
+    "src/finbalance/generator.py": "bead58f96eef392fad2f64e403e2501223b0b46c462f4173b1a438972303b701",
+    "src/finbalance/harness.py": "dadfdb5693ccb0a0c2c2b024002422176bebb5f384bb5a742b39bf0f83c1bc70",
+    "src/finbalance/ledger.py": "3a5ed6bff565cd507a25f20a254221bee21aeea0d26084c974536f33e6df5203",
+    "src/finbalance/llm.py": "613ffc76574bda44c631b4330aa0d7d0e41364abf2deef49858ef6e00916c9cb",
+    "src/finbalance/model.py": "4685abc2c4f08b61c12f2aa447de47d8046e559140d1f90aeaa6079cc08aeb40",
+    "src/finbalance/money.py": "28e5132f97a151fc72cae2eedc4fb021508d2a0dbdac7ee133e942057073b01e",
+    "src/finbalance/serialize.py": "7b4dd841b483acbac30d5aca562fa957fd6d6907f9e332c58325facfd7e2b6cd",
+    "src/finbalance/suite.py": "82f2d403e9413eef52e0667e8eeef3f67a8b56d0778091a3d038d45ec424c53a",
+    "src/finbalance/verifier.py": "09bfb606cf12a5786fedb75fe879b274f574e591ed9d2054642d4cd852c4c686"
+  },
+  "summary": {
+    "all_months_success": false,
+    "evaluated_months": 12,
+    "failed_months": 12,
+    "mean_final_score": 0.3499999999999999,
+    "monthly_reconciliation_rate": 0.0,
+    "planned_months": 12,
+    "reconciled_months": 0
+  }
+}
