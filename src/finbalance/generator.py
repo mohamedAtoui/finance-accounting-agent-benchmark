@@ -28,6 +28,7 @@ from .discrepancies import GenContext, build_base_activity, seed_discrepancies
 from .ledger import Ledger, replay
 from .model import (
     Account,
+    DiscrepancyKind,
     GroundTruth,
     Instance,
     JournalEntry,
@@ -50,6 +51,7 @@ def _balances_from(coa: tuple[Account, ...], entries: list[JournalEntry],
 def generate_instance(
     seed: int, k: int = 4, opening_balances: "dict[str, Cents] | None" = None,
     period_end: str = PERIOD_END, instance_id: "str | None" = None,
+    kinds: tuple[DiscrepancyKind, ...] | None = None,
 ) -> tuple[Instance, GroundTruth]:
     rng = Random(seed)
     coa = C.build_chart_of_accounts()
@@ -60,7 +62,7 @@ def generate_instance(
     asbooked_entries: list[JournalEntry] = list(base)
     docs: list[Statement] = []
     discrepancies = []
-    for res in seed_discrepancies(ctx, k):
+    for res in seed_discrepancies(ctx, k, kinds):
         correct_entries += res.correct_entries
         asbooked_entries += res.asbooked_entries
         docs += res.docs
