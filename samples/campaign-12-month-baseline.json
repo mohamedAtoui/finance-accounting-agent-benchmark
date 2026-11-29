@@ -360,6 +360,7 @@
   "schema_version": 1,
   "scope": "One fixed synthetic campaign and rule-based agent; not LLM reliability evidence",
   "source_sha256": {
+    "examples/campaign_baseline.py": "79a6b681c288006c6390bb4c9bce41fa3e338ea3178675236ad7e762f2576356",
     "src/finbalance/__init__.py": "d3308948b033503bbb5f837bf119f0976eedf12e929b097e9afce451b3543498",
     "src/finbalance/agents.py": "98de0ed95c58459900eb4f4e46e6de93cc25b9f22c0e9b4975356f9d4de817bd",
     "src/finbalance/campaign.py": "573bfbe4a99cf014e368d0cb57a6de4ad4581065a71c6dcdbc6038a49334d169",

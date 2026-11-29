@@ -4,6 +4,7 @@ import argparse
 from dataclasses import asdict
 from hashlib import sha256
 import json
+from math import fsum
 from pathlib import Path
 
 from finbalance.agents import BaselineAgent
@@ -28,14 +29,14 @@ def build_report() -> dict:
             "planned_months": config["months"], "evaluated_months": len(results),
             "reconciled_months": passed, "failed_months": len(results) - passed,
             "monthly_reconciliation_rate": passed / len(results),
-            "mean_final_score": sum(row.scorecard.final_score for row in results) / len(results),
+            "mean_final_score": fsum(row.scorecard.final_score for row in results) / len(results),
             "all_months_success": passed == len(results),
         },
         "months": [{"generator_seed": config["seed"] * 1000 + row.month - 1,
                     **asdict(row)} for row in results],
         "source_sha256": {
             str(path.relative_to(ROOT)): sha256(path.read_bytes()).hexdigest()
-            for path in sorted((ROOT / "src" / "finbalance").glob("*.py"))
+            for path in sorted([*(ROOT / "src" / "finbalance").glob("*.py"), Path(__file__)])
         },
     }
 
