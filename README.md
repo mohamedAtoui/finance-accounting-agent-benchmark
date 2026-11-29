@@ -49,6 +49,8 @@ See [the extension guide](docs/framework.md) for tools, adapters, and split rule
 All amounts are integer cents. Invalid or unbalanced entries are rejected.
 Protected-account and unauthorized-change violations gate the final score to zero.
 [Saved example runs](samples/runs/) include tool traces and replayable scorecards.
+A [fixed twelve-close baseline campaign](samples/campaign-12-month-baseline.md)
+reconciles 0/12 closes and shows accumulated account drift; it is not an LLM result.
 
 ## Evaluation limits
 
